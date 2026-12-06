@@ -1,586 +1,586 @@
 {
-  "lastDate": "2026-12-03",
+  "lastDate": "2026-12-04",
   "rows": [
     {
       "tipoTitulo": "Tesouro Selic",
+      "dataVencimento": "01/03/2031",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "0,12",
+      "taxaVenda": "0,13",
+      "puCompra": 20345.49,
+      "puVenda": 20326.46,
+      "puBase": 20326.46
+    },
+    {
+      "tipoTitulo": "Tesouro Selic",
       "dataVencimento": "01/03/2029",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "0,06",
-      "taxaVenda": "0,07",
-      "puCompra": 20409.1,
-      "puVenda": 20394.1,
-      "puBase": 20394.1
+      "dataBase": "04/12/2026",
+      "taxaCompra": "0,07",
+      "taxaVenda": "0,08",
+      "puCompra": 20419.39,
+      "puVenda": 20404.39,
+      "puBase": 20404.39
     },
     {
       "tipoTitulo": "Tesouro Selic",
       "dataVencimento": "01/03/2027",
-      "dataBase": "03/12/2026",
+      "dataBase": "04/12/2026",
       "taxaCompra": "0,07",
       "taxaVenda": "0,08",
-      "puCompra": 20435.39,
-      "puVenda": 20424.43,
-      "puBase": 20424.43
+      "puCompra": 20445.64,
+      "puVenda": 20434.66,
+      "puBase": 20434.66
     },
     {
       "tipoTitulo": "Tesouro Selic",
       "dataVencimento": "01/03/2028",
-      "dataBase": "03/12/2026",
+      "dataBase": "04/12/2026",
       "taxaCompra": "0,05",
       "taxaVenda": "0,06",
-      "puCompra": 20425.5,
-      "puVenda": 20412.48,
-      "puBase": 20412.48
-    },
-    {
-      "tipoTitulo": "Tesouro Selic",
-      "dataVencimento": "01/03/2031",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "0,12",
-      "taxaVenda": "0,13",
-      "puCompra": 20335.4,
-      "puVenda": 20316.37,
-      "puBase": 20316.37
-    },
-    {
-      "tipoTitulo": "Tesouro Prefixado",
-      "dataVencimento": "01/01/2028",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "13,58",
-      "taxaVenda": "13,70",
-      "puCompra": 872.46,
-      "puVenda": 871.03,
-      "puBase": 871.03
-    },
-    {
-      "tipoTitulo": "Tesouro Prefixado",
-      "dataVencimento": "01/01/2029",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "13,75",
-      "taxaVenda": "13,87",
-      "puCompra": 767.34,
-      "puVenda": 765.28,
-      "puBase": 765.28
-    },
-    {
-      "tipoTitulo": "Tesouro Prefixado",
-      "dataVencimento": "01/01/2027",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "13,54",
-      "taxaVenda": "13,66",
-      "puCompra": 990.47,
-      "puVenda": 989.88,
-      "puBase": 989.88
-    },
-    {
-      "tipoTitulo": "Tesouro Prefixado",
-      "dataVencimento": "01/01/2031",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "14,08",
-      "taxaVenda": "14,20",
-      "puCompra": 587.03,
-      "puVenda": 584.23,
-      "puBase": 584.23
+      "puCompra": 20435.62,
+      "puVenda": 20422.62,
+      "puBase": 20422.62
     },
     {
       "tipoTitulo": "Tesouro Prefixado",
       "dataVencimento": "01/01/2032",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "14,18",
-      "taxaVenda": "14,30",
-      "puCompra": 512.31,
-      "puVenda": 509.33,
-      "puBase": 509.33
+      "dataBase": "04/12/2026",
+      "taxaCompra": "14,52",
+      "taxaVenda": "14,64",
+      "puCompra": 504.95,
+      "puVenda": 502.02,
+      "puBase": 502.02
     },
     {
-      "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
-      "dataVencimento": "15/05/2035",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,40",
-      "taxaVenda": "7,52",
-      "puCompra": 4409.54,
-      "puVenda": 4375.38,
-      "puBase": 4375.38
+      "tipoTitulo": "Tesouro Prefixado",
+      "dataVencimento": "01/01/2031",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "14,41",
+      "taxaVenda": "14,53",
+      "puCompra": 580.52,
+      "puVenda": 577.76,
+      "puBase": 577.76
     },
     {
-      "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
-      "dataVencimento": "15/08/2032",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,43",
-      "taxaVenda": "7,55",
-      "puCompra": 4574.11,
-      "puVenda": 4548.01,
-      "puBase": 4548.01
+      "tipoTitulo": "Tesouro Prefixado",
+      "dataVencimento": "01/01/2027",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "13,53",
+      "taxaVenda": "13,65",
+      "puCompra": 990.97,
+      "puVenda": 990.39,
+      "puBase": 990.39
+    },
+    {
+      "tipoTitulo": "Tesouro Prefixado",
+      "dataVencimento": "01/01/2028",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "13,77",
+      "taxaVenda": "13,89",
+      "puCompra": 871.34,
+      "puVenda": 869.92,
+      "puBase": 869.92
+    },
+    {
+      "tipoTitulo": "Tesouro Prefixado",
+      "dataVencimento": "01/01/2029",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "14,03",
+      "taxaVenda": "14,15",
+      "puCompra": 763.87,
+      "puVenda": 761.82,
+      "puBase": 761.82
     },
     {
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "dataVencimento": "15/05/2045",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,15",
-      "taxaVenda": "7,27",
-      "puCompra": 4272.92,
-      "puVenda": 4219.52,
-      "puBase": 4219.52
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,28",
+      "taxaVenda": "7,40",
+      "puCompra": 4219.5,
+      "puVenda": 4166.12,
+      "puBase": 4166.12
     },
     {
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
-      "dataVencimento": "15/05/2037",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,27",
-      "taxaVenda": "7,39",
-      "puCompra": 4387.1,
-      "puVenda": 4347.69,
-      "puBase": 4347.69
+      "dataVencimento": "15/08/2040",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,30",
+      "taxaVenda": "7,42",
+      "puCompra": 4368.07,
+      "puVenda": 4321.38,
+      "puBase": 4321.38
+    },
+    {
+      "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
+      "dataVencimento": "15/05/2035",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,50",
+      "taxaVenda": "7,62",
+      "puCompra": 4385.26,
+      "puVenda": 4350.35,
+      "puBase": 4350.35
+    },
+    {
+      "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
+      "dataVencimento": "15/08/2032",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,51",
+      "taxaVenda": "7,63",
+      "puCompra": 4560.77,
+      "puVenda": 4533.74,
+      "puBase": 4533.74
+    },
+    {
+      "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
+      "dataVencimento": "15/08/2050",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,28",
+      "taxaVenda": "7,40",
+      "puCompra": 4221,
+      "puVenda": 4162.78,
+      "puBase": 4162.78
     },
     {
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "dataVencimento": "15/05/2055",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,14",
-      "taxaVenda": "7,26",
-      "puCompra": 4175.41,
-      "puVenda": 4113.76,
-      "puBase": 4113.76
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,26",
+      "taxaVenda": "7,38",
+      "puCompra": 4117.92,
+      "puVenda": 4056.74,
+      "puBase": 4056.74
     },
     {
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "dataVencimento": "15/08/2060",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,16",
-      "taxaVenda": "7,28",
-      "puCompra": 4202.85,
-      "puVenda": 4139.24,
-      "puBase": 4139.24
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,29",
+      "taxaVenda": "7,41",
+      "puCompra": 4138.33,
+      "puVenda": 4075.49,
+      "puBase": 4075.49
     },
     {
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
-      "dataVencimento": "15/08/2050",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,15",
-      "taxaVenda": "7,27",
-      "puCompra": 4279.96,
-      "puVenda": 4221.42,
-      "puBase": 4221.42
-    },
-    {
-      "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
-      "dataVencimento": "15/08/2040",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,17",
-      "taxaVenda": "7,29",
-      "puCompra": 4413.72,
-      "puVenda": 4367.35,
-      "puBase": 4367.35
+      "dataVencimento": "15/05/2037",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,37",
+      "taxaVenda": "7,49",
+      "puCompra": 4358.37,
+      "puVenda": 4318.33,
+      "puBase": 4318.33
     },
     {
       "tipoTitulo": "Tesouro IPCA+ com Juros Semestrais",
       "dataVencimento": "15/08/2030",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,37",
-      "taxaVenda": "7,49",
-      "puCompra": 4675.87,
-      "puVenda": 4656.93,
-      "puBase": 4656.93
-    },
-    {
-      "tipoTitulo": "Tesouro IPCA+",
-      "dataVencimento": "15/08/2050",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,10",
-      "taxaVenda": "7,22",
-      "puCompra": 951.15,
-      "puVenda": 926.04,
-      "puBase": 926.04
-    },
-    {
-      "tipoTitulo": "Tesouro IPCA+",
-      "dataVencimento": "15/05/2045",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,09",
-      "taxaVenda": "7,21",
-      "puCompra": 1362.84,
-      "puVenda": 1334.63,
-      "puBase": 1334.63
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,42",
+      "taxaVenda": "7,54",
+      "puCompra": 4671.66,
+      "puVenda": 4651.7,
+      "puBase": 4651.7
     },
     {
       "tipoTitulo": "Tesouro IPCA+",
       "dataVencimento": "15/08/2040",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,11",
-      "taxaVenda": "7,23",
-      "puCompra": 1877.02,
-      "puVenda": 1847.89,
-      "puBase": 1847.89
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,25",
+      "taxaVenda": "7,37",
+      "puCompra": 1845.06,
+      "puVenda": 1816.05,
+      "puBase": 1816.05
     },
     {
       "tipoTitulo": "Tesouro IPCA+",
-      "dataVencimento": "15/05/2029",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,26",
-      "taxaVenda": "7,38",
-      "puCompra": 4038,
-      "puVenda": 4025.51,
-      "puBase": 4025.51
+      "dataVencimento": "15/08/2050",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,24",
+      "taxaVenda": "7,36",
+      "puCompra": 922.91,
+      "puVenda": 898.37,
+      "puBase": 898.37
+    },
+    {
+      "tipoTitulo": "Tesouro IPCA+",
+      "dataVencimento": "15/05/2045",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,23",
+      "taxaVenda": "7,35",
+      "puCompra": 1331.41,
+      "puVenda": 1303.59,
+      "puBase": 1303.59
     },
     {
       "tipoTitulo": "Tesouro IPCA+",
       "dataVencimento": "15/05/2035",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,42",
-      "taxaVenda": "7,54",
-      "puCompra": 2624.69,
-      "puVenda": 2599.19,
-      "puBase": 2599.19
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,53",
+      "taxaVenda": "7,65",
+      "puCompra": 2603.89,
+      "puVenda": 2578.04,
+      "puBase": 2578.04
+    },
+    {
+      "tipoTitulo": "Tesouro IPCA+",
+      "dataVencimento": "15/05/2029",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,32",
+      "taxaVenda": "7,44",
+      "puCompra": 4035.05,
+      "puVenda": 4021.67,
+      "puBase": 4021.67
     },
     {
       "tipoTitulo": "Tesouro IPCA+",
       "dataVencimento": "15/08/2032",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,46",
-      "taxaVenda": "7,58",
-      "puCompra": 3182.61,
-      "puVenda": 3161.28,
-      "puBase": 3161.28
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,55",
+      "taxaVenda": "7,67",
+      "puCompra": 3169.55,
+      "puVenda": 3147.62,
+      "puBase": 3147.62
     },
     {
       "tipoTitulo": "Tesouro IGPM+ com Juros Semestrais",
       "dataVencimento": "01/01/2031",
-      "dataBase": "03/12/2026",
+      "dataBase": "04/12/2026",
       "taxaCompra": "7,59",
       "taxaVenda": "7,71",
-      "puCompra": 8210.69,
-      "puVenda": 8177.24,
-      "puBase": 8177.24
-    },
-    {
-      "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
-      "dataVencimento": "01/01/2033",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "14,24",
-      "taxaVenda": "14,36",
-      "puCompra": 883.09,
-      "puVenda": 878.61,
-      "puBase": 878.61
-    },
-    {
-      "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
-      "dataVencimento": "01/01/2037",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "14,27",
-      "taxaVenda": "14,39",
-      "puCompra": 829.43,
-      "puVenda": 823.95,
-      "puBase": 823.95
-    },
-    {
-      "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
-      "dataVencimento": "01/01/2027",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "13,58",
-      "taxaVenda": "13,70",
-      "puCompra": 1038.78,
-      "puVenda": 1038.17,
-      "puBase": 1038.17
+      "puCompra": 8217.27,
+      "puVenda": 8181.04,
+      "puBase": 8181.04
     },
     {
       "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
       "dataVencimento": "01/01/2031",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "14,05",
-      "taxaVenda": "14,17",
-      "puCompra": 927.69,
-      "puVenda": 924.05,
-      "puBase": 924.05
+      "dataBase": "04/12/2026",
+      "taxaCompra": "14,38",
+      "taxaVenda": "14,50",
+      "puCompra": 919.55,
+      "puVenda": 915.95,
+      "puBase": 915.95
+    },
+    {
+      "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
+      "dataVencimento": "01/01/2037",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "14,61",
+      "taxaVenda": "14,73",
+      "puCompra": 815.71,
+      "puVenda": 810.36,
+      "puBase": 810.36
     },
     {
       "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
       "dataVencimento": "01/01/2029",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "13,63",
-      "taxaVenda": "13,75",
-      "puCompra": 982.83,
-      "puVenda": 980.44,
-      "puBase": 980.44
+      "dataBase": "04/12/2026",
+      "taxaCompra": "13,90",
+      "taxaVenda": "14,02",
+      "puCompra": 979.09,
+      "puVenda": 976.7,
+      "puBase": 976.7
     },
     {
       "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
       "dataVencimento": "01/01/2035",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "14,31",
-      "taxaVenda": "14,43",
-      "puCompra": 850.99,
-      "puVenda": 845.92,
-      "puBase": 845.92
+      "dataBase": "04/12/2026",
+      "taxaCompra": "14,65",
+      "taxaVenda": "14,77",
+      "puCompra": 838.48,
+      "puVenda": 833.53,
+      "puBase": 833.53
     },
     {
-      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
-      "dataVencimento": "15/12/2069",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,12",
-      "taxaVenda": "7,24",
-      "puCompra": 538.64,
-      "puVenda": 520.26,
-      "puBase": 520.26
+      "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
+      "dataVencimento": "01/01/2033",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "14,57",
+      "taxaVenda": "14,69",
+      "puCompra": 872.59,
+      "puVenda": 868.18,
+      "puBase": 868.18
+    },
+    {
+      "tipoTitulo": "Tesouro Prefixado com Juros Semestrais",
+      "dataVencimento": "01/01/2027",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "13,57",
+      "taxaVenda": "13,69",
+      "puCompra": 1039.31,
+      "puVenda": 1038.71,
+      "puBase": 1038.71
     },
     {
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "dataVencimento": "15/12/2084",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,15",
-      "taxaVenda": "7,27",
-      "puCompra": 190.7,
-      "puVenda": 181.15,
-      "puBase": 181.15
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,29",
+      "taxaVenda": "7,41",
+      "puCompra": 179.8,
+      "puVenda": 170.78,
+      "puBase": 170.78
     },
     {
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "dataVencimento": "15/12/2074",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,13",
-      "taxaVenda": "7,25",
-      "puCompra": 381.41,
-      "puVenda": 366.35,
-      "puBase": 366.35
-    },
-    {
-      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
-      "dataVencimento": "15/12/2079",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,15",
-      "taxaVenda": "7,27",
-      "puCompra": 268.79,
-      "puVenda": 256.75,
-      "puBase": 256.75
-    },
-    {
-      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
-      "dataVencimento": "15/12/2064",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,11",
-      "taxaVenda": "7,23",
-      "puCompra": 759.95,
-      "puVenda": 738.12,
-      "puBase": 738.12
-    },
-    {
-      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
-      "dataVencimento": "15/12/2059",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,10",
-      "taxaVenda": "7,22",
-      "puCompra": 1071.05,
-      "puVenda": 1046.07,
-      "puBase": 1046.07
-    },
-    {
-      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
-      "dataVencimento": "15/12/2049",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,20",
-      "taxaVenda": "7,32",
-      "puCompra": 2096.81,
-      "puVenda": 2070.92,
-      "puBase": 2070.92
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,27",
+      "taxaVenda": "7,39",
+      "puCompra": 364.3,
+      "puVenda": 349.87,
+      "puBase": 349.87
     },
     {
       "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
       "dataVencimento": "15/12/2054",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,14",
-      "taxaVenda": "7,26",
-      "puCompra": 1497.36,
-      "puVenda": 1470.63,
-      "puBase": 1470.63
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,27",
+      "taxaVenda": "7,39",
+      "puCompra": 1469.96,
+      "puVenda": 1443.49,
+      "puBase": 1443.49
+    },
+    {
+      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
+      "dataVencimento": "15/12/2069",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,25",
+      "taxaVenda": "7,37",
+      "puCompra": 519.3,
+      "puVenda": 501.51,
+      "puBase": 501.51
+    },
+    {
+      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
+      "dataVencimento": "15/12/2079",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,29",
+      "taxaVenda": "7,41",
+      "puCompra": 255.07,
+      "puVenda": 243.62,
+      "puBase": 243.62
+    },
+    {
+      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
+      "dataVencimento": "15/12/2049",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,33",
+      "taxaVenda": "7,45",
+      "puCompra": 2070.95,
+      "puVenda": 2045.04,
+      "puBase": 2045.04
+    },
+    {
+      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
+      "dataVencimento": "15/12/2059",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,24",
+      "taxaVenda": "7,36",
+      "puCompra": 1043.09,
+      "puVenda": 1018.61,
+      "puBase": 1018.61
+    },
+    {
+      "tipoTitulo": "Tesouro Renda+ Aposentadoria Extra",
+      "dataVencimento": "15/12/2064",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,24",
+      "taxaVenda": "7,36",
+      "puCompra": 737.09,
+      "puVenda": 715.81,
+      "puBase": 715.81
     },
     {
       "tipoTitulo": "Tesouro Educa+",
       "dataVencimento": "15/12/2040",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,20",
-      "taxaVenda": "7,32",
-      "puCompra": 2161.49,
-      "puVenda": 2133.37,
-      "puBase": 2133.37
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2044",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,10",
-      "taxaVenda": "7,22",
-      "puCompra": 1662.34,
-      "puVenda": 1633.4,
-      "puBase": 1633.4
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2034",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,43",
-      "taxaVenda": "7,55",
-      "puCompra": 3234.22,
-      "puVenda": 3213.54,
-      "puBase": 3213.54
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2047",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,09",
-      "taxaVenda": "7,21",
-      "puCompra": 1357.36,
-      "puVenda": 1329.28,
-      "puBase": 1329.28
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2041",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,16",
-      "taxaVenda": "7,28",
-      "puCompra": 2026.28,
-      "puVenda": 1997.69,
-      "puBase": 1997.69
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2048",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,09",
-      "taxaVenda": "7,21",
-      "puCompra": 1268.18,
-      "puVenda": 1240.56,
-      "puBase": 1240.56
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2043",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,11",
-      "taxaVenda": "7,23",
-      "puCompra": 1777.42,
-      "puVenda": 1748.42,
-      "puBase": 1748.42
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2038",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,31",
-      "taxaVenda": "7,43",
-      "puCompra": 2457.9,
-      "puVenda": 2431.34,
-      "puBase": 2431.34
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2030",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,09",
-      "taxaVenda": "7,21",
-      "puCompra": 3414.49,
-      "puVenda": 3405.84,
-      "puBase": 3405.84
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2036",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,40",
-      "taxaVenda": "7,52",
-      "puCompra": 2809.99,
-      "puVenda": 2785.82,
-      "puBase": 2785.82
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2037",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,36",
-      "taxaVenda": "7,48",
-      "puCompra": 2625.71,
-      "puVenda": 2600.23,
-      "puBase": 2600.23
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2031",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,21",
-      "taxaVenda": "7,33",
-      "puCompra": 4025.42,
-      "puVenda": 4013.02,
-      "puBase": 4013.02
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2042",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,13",
-      "taxaVenda": "7,25",
-      "puCompra": 1898.6,
-      "puVenda": 1869.71,
-      "puBase": 1869.71
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2039",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,25",
-      "taxaVenda": "7,37",
-      "puCompra": 2305.13,
-      "puVenda": 2277.68,
-      "puBase": 2277.68
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2035",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,43",
-      "taxaVenda": "7,55",
-      "puCompra": 3011.44,
-      "puVenda": 2988.86,
-      "puBase": 2988.86
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2032",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,36",
-      "taxaVenda": "7,48",
-      "puCompra": 3738.4,
-      "puVenda": 3722.76,
-      "puBase": 3722.76
-    },
-    {
-      "tipoTitulo": "Tesouro Educa+",
-      "dataVencimento": "15/12/2045",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,10",
-      "taxaVenda": "7,22",
-      "puCompra": 1552.75,
-      "puVenda": 1524.01,
-      "puBase": 1524.01
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,32",
+      "taxaVenda": "7,44",
+      "puCompra": 2135.53,
+      "puVenda": 2107.31,
+      "puBase": 2107.31
     },
     {
       "tipoTitulo": "Tesouro Educa+",
       "dataVencimento": "15/12/2046",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,10",
-      "taxaVenda": "7,22",
-      "puCompra": 1450.47,
-      "puVenda": 1422.05,
-      "puBase": 1422.05
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,24",
+      "taxaVenda": "7,36",
+      "puCompra": 1418.89,
+      "puVenda": 1390.8,
+      "puBase": 1390.8
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2044",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,25",
+      "taxaVenda": "7,37",
+      "puCompra": 1628.04,
+      "puVenda": 1599.38,
+      "puBase": 1599.38
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2034",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,52",
+      "taxaVenda": "7,64",
+      "puCompra": 3221.69,
+      "puVenda": 3200.39,
+      "puBase": 3200.39
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2047",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,24",
+      "taxaVenda": "7,36",
+      "puCompra": 1323.82,
+      "puVenda": 1296.18,
+      "puBase": 1296.18
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2041",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,29",
+      "taxaVenda": "7,41",
+      "puCompra": 1997.4,
+      "puVenda": 1968.81,
+      "puBase": 1968.81
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2048",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,24",
+      "taxaVenda": "7,36",
+      "puCompra": 1235.12,
+      "puVenda": 1207.99,
+      "puBase": 1207.99
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2043",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,25",
+      "taxaVenda": "7,37",
+      "puCompra": 1745.51,
+      "puVenda": 1716.69,
+      "puBase": 1716.69
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2038",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,42",
+      "taxaVenda": "7,54",
+      "puCompra": 2435.95,
+      "puVenda": 2409.12,
+      "puBase": 2409.12
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2030",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,14",
+      "taxaVenda": "7,26",
+      "puCompra": 3413.52,
+      "puVenda": 3404.12,
+      "puBase": 3404.12
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2036",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,50",
+      "taxaVenda": "7,62",
+      "puCompra": 2792.51,
+      "puVenda": 2767.9,
+      "puBase": 2767.9
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2031",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,26",
+      "taxaVenda": "7,38",
+      "puCompra": 4023.39,
+      "puVenda": 4010.11,
+      "puBase": 4010.11
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2042",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,27",
+      "taxaVenda": "7,39",
+      "puCompra": 1866.95,
+      "puVenda": 1838.17,
+      "puBase": 1838.17
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2039",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,37",
+      "taxaVenda": "7,49",
+      "puCompra": 2280,
+      "puVenda": 2252.38,
+      "puBase": 2252.38
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2035",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,53",
+      "taxaVenda": "7,65",
+      "puCompra": 2995.49,
+      "puVenda": 2972.39,
+      "puBase": 2972.39
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2032",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,43",
+      "taxaVenda": "7,55",
+      "puCompra": 3732.46,
+      "puVenda": 3716.02,
+      "puBase": 3716.02
     },
     {
       "tipoTitulo": "Tesouro Educa+",
       "dataVencimento": "15/12/2033",
-      "dataBase": "03/12/2026",
-      "taxaCompra": "7,41",
-      "taxaVenda": "7,53",
-      "puCompra": 3476.49,
-      "puVenda": 3458.11,
-      "puBase": 3458.11
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,49",
+      "taxaVenda": "7,61",
+      "puCompra": 3467.32,
+      "puVenda": 3448.23,
+      "puBase": 3448.23
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2045",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,24",
+      "taxaVenda": "7,36",
+      "puCompra": 1520.91,
+      "puVenda": 1492.47,
+      "puBase": 1492.47
+    },
+    {
+      "tipoTitulo": "Tesouro Educa+",
+      "dataVencimento": "15/12/2037",
+      "dataBase": "04/12/2026",
+      "taxaCompra": "7,46",
+      "taxaVenda": "7,58",
+      "puCompra": 2606.95,
+      "puVenda": 2581.1,
+      "puBase": 2581.1
     }
   ],
-  "updatedAt": "2026-12-05T03:42:39.625Z"
+  "updatedAt": "2026-12-06T03:22:03.653Z"
 }
